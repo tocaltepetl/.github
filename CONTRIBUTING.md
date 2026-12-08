@@ -24,6 +24,12 @@ Para pedir al gobierno que abra sus datos, sigue la
 un archivo por solicitud en `docs/solicitudes/` del proyecto, revisado en un PR
 antes de enviarlo, y seguimiento con un issue `transparencia`.
 
+## Que los buscadores encuentren el sitio
+Todo proyecto con página publica `robots.txt` con la línea `Sitemap`,
+`sitemap.xml` y `<link rel="canonical">` en cada página, y se enlaza desde la
+portada [tocaltepetl.org](https://tocaltepetl.org). Detalle, verificación y el
+alta en Google Search Console y Bing en [docs/buscadores.md](docs/buscadores.md).
+
 ## Identidad
 Los proyectos **no son oficiales**. No uses logos, nombres ni imágenes de
 dependencias de gobierno ni de sus apps, ni textos que hagan parecer que lo
